@@ -1,0 +1,586 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Ukázková data: adresy example.com, zboží i ceny jsou vymyšlené. EAN chybí, doplní se ze skutečných produktů. -->
+<SHOP>
+<SHOPITEM>
+  <ITEM_ID>plast-korinek-1</ITEM_ID>
+  <PRODUCTNAME>Plášť Kořínek 27,5 × 2,25</PRODUCTNAME>
+  <DESCRIPTION>Vyšší vzorek drží v hlíně i na mokrých kořenech. Na delší přesuny po asfaltu je lepší plášť Úvoz.</DESCRIPTION>
+  <URL>https://example.com/zbozi/plast-korinek/?varianta=1</URL>
+  <IMGURL>https://example.com/foto/plast-korinek.jpg</IMGURL>
+  <PRICE_VAT>749</PRICE_VAT>
+  <CATEGORYTEXT>Heureka.cz | Sport a outdoor | Sporty | Cyklistika | Komponenty na kolo | Pláště na kolo</CATEGORYTEXT>
+  <DELIVERY_DATE>1</DELIVERY_DATE>
+  <DELIVERY><DELIVERY_ID>ZASILKOVNA</DELIVERY_ID><DELIVERY_PRICE>79</DELIVERY_PRICE><DELIVERY_PRICE_COD>118</DELIVERY_PRICE_COD></DELIVERY>
+  <DELIVERY><DELIVERY_ID>PPL</DELIVERY_ID><DELIVERY_PRICE>109</DELIVERY_PRICE><DELIVERY_PRICE_COD>148</DELIVERY_PRICE_COD></DELIVERY>
+  <ITEMGROUP_ID>plast-korinek</ITEMGROUP_ID>
+  <PARAM><PARAM_NAME>Rozměr</PARAM_NAME><VAL>27,5 × 2,25</VAL></PARAM>
+  <PARAM><PARAM_NAME>Patka</PARAM_NAME><VAL>kevlarová</VAL></PARAM>
+  <PARAM><PARAM_NAME>Bezdušové použití</PARAM_NAME><VAL>ano</VAL></PARAM>
+</SHOPITEM>
+<SHOPITEM>
+  <ITEM_ID>plast-korinek-2</ITEM_ID>
+  <PRODUCTNAME>Plášť Kořínek 29 × 2,25</PRODUCTNAME>
+  <DESCRIPTION>Vyšší vzorek drží v hlíně i na mokrých kořenech. Na delší přesuny po asfaltu je lepší plášť Úvoz.</DESCRIPTION>
+  <URL>https://example.com/zbozi/plast-korinek/?varianta=2</URL>
+  <IMGURL>https://example.com/foto/plast-korinek.jpg</IMGURL>
+  <PRICE_VAT>790</PRICE_VAT>
+  <CATEGORYTEXT>Heureka.cz | Sport a outdoor | Sporty | Cyklistika | Komponenty na kolo | Pláště na kolo</CATEGORYTEXT>
+  <DELIVERY_DATE>1</DELIVERY_DATE>
+  <DELIVERY><DELIVERY_ID>ZASILKOVNA</DELIVERY_ID><DELIVERY_PRICE>79</DELIVERY_PRICE><DELIVERY_PRICE_COD>118</DELIVERY_PRICE_COD></DELIVERY>
+  <DELIVERY><DELIVERY_ID>PPL</DELIVERY_ID><DELIVERY_PRICE>109</DELIVERY_PRICE><DELIVERY_PRICE_COD>148</DELIVERY_PRICE_COD></DELIVERY>
+  <ITEMGROUP_ID>plast-korinek</ITEMGROUP_ID>
+  <PARAM><PARAM_NAME>Rozměr</PARAM_NAME><VAL>29 × 2,25</VAL></PARAM>
+  <PARAM><PARAM_NAME>Patka</PARAM_NAME><VAL>kevlarová</VAL></PARAM>
+  <PARAM><PARAM_NAME>Bezdušové použití</PARAM_NAME><VAL>ano</VAL></PARAM>
+</SHOPITEM>
+<SHOPITEM>
+  <ITEM_ID>plast-korinek-3</ITEM_ID>
+  <PRODUCTNAME>Plášť Kořínek 29 × 2,40</PRODUCTNAME>
+  <DESCRIPTION>Vyšší vzorek drží v hlíně i na mokrých kořenech. Na delší přesuny po asfaltu je lepší plášť Úvoz.</DESCRIPTION>
+  <URL>https://example.com/zbozi/plast-korinek/?varianta=3</URL>
+  <IMGURL>https://example.com/foto/plast-korinek.jpg</IMGURL>
+  <PRICE_VAT>840</PRICE_VAT>
+  <CATEGORYTEXT>Heureka.cz | Sport a outdoor | Sporty | Cyklistika | Komponenty na kolo | Pláště na kolo</CATEGORYTEXT>
+  <DELIVERY_DATE>5</DELIVERY_DATE>
+  <DELIVERY><DELIVERY_ID>ZASILKOVNA</DELIVERY_ID><DELIVERY_PRICE>79</DELIVERY_PRICE><DELIVERY_PRICE_COD>118</DELIVERY_PRICE_COD></DELIVERY>
+  <DELIVERY><DELIVERY_ID>PPL</DELIVERY_ID><DELIVERY_PRICE>109</DELIVERY_PRICE><DELIVERY_PRICE_COD>148</DELIVERY_PRICE_COD></DELIVERY>
+  <ITEMGROUP_ID>plast-korinek</ITEMGROUP_ID>
+  <PARAM><PARAM_NAME>Rozměr</PARAM_NAME><VAL>29 × 2,40</VAL></PARAM>
+  <PARAM><PARAM_NAME>Patka</PARAM_NAME><VAL>kevlarová</VAL></PARAM>
+  <PARAM><PARAM_NAME>Bezdušové použití</PARAM_NAME><VAL>ano</VAL></PARAM>
+</SHOPITEM>
+<SHOPITEM>
+  <ITEM_ID>plast-uvoz-1</ITEM_ID>
+  <PRODUCTNAME>Plášť Úvoz 28 × 1,60</PRODUCTNAME>
+  <DESCRIPTION>Hladký střed jede lehce po asfaltu, boky podrží v zatáčce na šotolině.</DESCRIPTION>
+  <URL>https://example.com/zbozi/plast-uvoz/?varianta=1</URL>
+  <IMGURL>https://example.com/foto/plast-uvoz.jpg</IMGURL>
+  <PRICE_VAT>690</PRICE_VAT>
+  <CATEGORYTEXT>Heureka.cz | Sport a outdoor | Sporty | Cyklistika | Komponenty na kolo | Pláště na kolo</CATEGORYTEXT>
+  <DELIVERY_DATE>1</DELIVERY_DATE>
+  <DELIVERY><DELIVERY_ID>ZASILKOVNA</DELIVERY_ID><DELIVERY_PRICE>79</DELIVERY_PRICE><DELIVERY_PRICE_COD>118</DELIVERY_PRICE_COD></DELIVERY>
+  <DELIVERY><DELIVERY_ID>PPL</DELIVERY_ID><DELIVERY_PRICE>109</DELIVERY_PRICE><DELIVERY_PRICE_COD>148</DELIVERY_PRICE_COD></DELIVERY>
+  <ITEMGROUP_ID>plast-uvoz</ITEMGROUP_ID>
+  <PARAM><PARAM_NAME>Rozměr</PARAM_NAME><VAL>28 × 1,60</VAL></PARAM>
+  <PARAM><PARAM_NAME>Patka</PARAM_NAME><VAL>kevlarová</VAL></PARAM>
+  <PARAM><PARAM_NAME>Bezdušové použití</PARAM_NAME><VAL>ano</VAL></PARAM>
+</SHOPITEM>
+<SHOPITEM>
+  <ITEM_ID>plast-uvoz-2</ITEM_ID>
+  <PRODUCTNAME>Plášť Úvoz 28 × 1,75</PRODUCTNAME>
+  <DESCRIPTION>Hladký střed jede lehce po asfaltu, boky podrží v zatáčce na šotolině.</DESCRIPTION>
+  <URL>https://example.com/zbozi/plast-uvoz/?varianta=2</URL>
+  <IMGURL>https://example.com/foto/plast-uvoz.jpg</IMGURL>
+  <PRICE_VAT>690</PRICE_VAT>
+  <CATEGORYTEXT>Heureka.cz | Sport a outdoor | Sporty | Cyklistika | Komponenty na kolo | Pláště na kolo</CATEGORYTEXT>
+  <DELIVERY_DATE>1</DELIVERY_DATE>
+  <DELIVERY><DELIVERY_ID>ZASILKOVNA</DELIVERY_ID><DELIVERY_PRICE>79</DELIVERY_PRICE><DELIVERY_PRICE_COD>118</DELIVERY_PRICE_COD></DELIVERY>
+  <DELIVERY><DELIVERY_ID>PPL</DELIVERY_ID><DELIVERY_PRICE>109</DELIVERY_PRICE><DELIVERY_PRICE_COD>148</DELIVERY_PRICE_COD></DELIVERY>
+  <ITEMGROUP_ID>plast-uvoz</ITEMGROUP_ID>
+  <PARAM><PARAM_NAME>Rozměr</PARAM_NAME><VAL>28 × 1,75</VAL></PARAM>
+  <PARAM><PARAM_NAME>Patka</PARAM_NAME><VAL>kevlarová</VAL></PARAM>
+  <PARAM><PARAM_NAME>Bezdušové použití</PARAM_NAME><VAL>ano</VAL></PARAM>
+</SHOPITEM>
+<SHOPITEM>
+  <ITEM_ID>plast-dojizdka-1</ITEM_ID>
+  <PRODUCTNAME>Plášť Dojížďka 28 × 1,50</PRODUCTNAME>
+  <DESCRIPTION>Vrstva proti průpichu a reflexní pruh na boku. Je těžší, zato vydrží.</DESCRIPTION>
+  <URL>https://example.com/zbozi/plast-dojizdka/?varianta=1</URL>
+  <IMGURL>https://example.com/foto/plast-dojizdka.jpg</IMGURL>
+  <PRICE_VAT>429</PRICE_VAT>
+  <CATEGORYTEXT>Heureka.cz | Sport a outdoor | Sporty | Cyklistika | Komponenty na kolo | Pláště na kolo</CATEGORYTEXT>
+  <DELIVERY_DATE>1</DELIVERY_DATE>
+  <DELIVERY><DELIVERY_ID>ZASILKOVNA</DELIVERY_ID><DELIVERY_PRICE>79</DELIVERY_PRICE><DELIVERY_PRICE_COD>118</DELIVERY_PRICE_COD></DELIVERY>
+  <DELIVERY><DELIVERY_ID>PPL</DELIVERY_ID><DELIVERY_PRICE>109</DELIVERY_PRICE><DELIVERY_PRICE_COD>148</DELIVERY_PRICE_COD></DELIVERY>
+  <ITEMGROUP_ID>plast-dojizdka</ITEMGROUP_ID>
+  <PARAM><PARAM_NAME>Rozměr</PARAM_NAME><VAL>28 × 1,50</VAL></PARAM>
+  <PARAM><PARAM_NAME>Patka</PARAM_NAME><VAL>drátová</VAL></PARAM>
+  <PARAM><PARAM_NAME>Bezdušové použití</PARAM_NAME><VAL>ne</VAL></PARAM>
+</SHOPITEM>
+<SHOPITEM>
+  <ITEM_ID>plast-dojizdka-2</ITEM_ID>
+  <PRODUCTNAME>Plášť Dojížďka 27,5 × 1,75</PRODUCTNAME>
+  <DESCRIPTION>Vrstva proti průpichu a reflexní pruh na boku. Je těžší, zato vydrží.</DESCRIPTION>
+  <URL>https://example.com/zbozi/plast-dojizdka/?varianta=2</URL>
+  <IMGURL>https://example.com/foto/plast-dojizdka.jpg</IMGURL>
+  <PRICE_VAT>449</PRICE_VAT>
+  <CATEGORYTEXT>Heureka.cz | Sport a outdoor | Sporty | Cyklistika | Komponenty na kolo | Pláště na kolo</CATEGORYTEXT>
+  <DELIVERY_DATE>1</DELIVERY_DATE>
+  <DELIVERY><DELIVERY_ID>ZASILKOVNA</DELIVERY_ID><DELIVERY_PRICE>79</DELIVERY_PRICE><DELIVERY_PRICE_COD>118</DELIVERY_PRICE_COD></DELIVERY>
+  <DELIVERY><DELIVERY_ID>PPL</DELIVERY_ID><DELIVERY_PRICE>109</DELIVERY_PRICE><DELIVERY_PRICE_COD>148</DELIVERY_PRICE_COD></DELIVERY>
+  <ITEMGROUP_ID>plast-dojizdka</ITEMGROUP_ID>
+  <PARAM><PARAM_NAME>Rozměr</PARAM_NAME><VAL>27,5 × 1,75</VAL></PARAM>
+  <PARAM><PARAM_NAME>Patka</PARAM_NAME><VAL>drátová</VAL></PARAM>
+  <PARAM><PARAM_NAME>Bezdušové použití</PARAM_NAME><VAL>ne</VAL></PARAM>
+</SHOPITEM>
+<SHOPITEM>
+  <ITEM_ID>duse-galuskovy-1</ITEM_ID>
+  <PRODUCTNAME>Duše s galuskovým ventilkem 27,5″</PRODUCTNAME>
+  <DESCRIPTION>Náhradní duše do brašny. Rozměr vyberte podle čísla na boku pláště.</DESCRIPTION>
+  <URL>https://example.com/zbozi/duse-galuskovy/?varianta=1</URL>
+  <IMGURL>https://example.com/foto/duse-galuskovy.jpg</IMGURL>
+  <PRICE_VAT>129</PRICE_VAT>
+  <CATEGORYTEXT>Heureka.cz | Sport a outdoor | Sporty | Cyklistika | Komponenty na kolo | Duše na kolo</CATEGORYTEXT>
+  <DELIVERY_DATE>1</DELIVERY_DATE>
+  <DELIVERY><DELIVERY_ID>ZASILKOVNA</DELIVERY_ID><DELIVERY_PRICE>79</DELIVERY_PRICE><DELIVERY_PRICE_COD>118</DELIVERY_PRICE_COD></DELIVERY>
+  <DELIVERY><DELIVERY_ID>PPL</DELIVERY_ID><DELIVERY_PRICE>109</DELIVERY_PRICE><DELIVERY_PRICE_COD>148</DELIVERY_PRICE_COD></DELIVERY>
+  <ITEMGROUP_ID>duse-galuskovy</ITEMGROUP_ID>
+  <PARAM><PARAM_NAME>Rozměr</PARAM_NAME><VAL>27,5″</VAL></PARAM>
+  <PARAM><PARAM_NAME>Ventilek</PARAM_NAME><VAL>galuskový, 42 mm</VAL></PARAM>
+  <PARAM><PARAM_NAME>Materiál</PARAM_NAME><VAL>butyl</VAL></PARAM>
+</SHOPITEM>
+<SHOPITEM>
+  <ITEM_ID>duse-galuskovy-2</ITEM_ID>
+  <PRODUCTNAME>Duše s galuskovým ventilkem 28″</PRODUCTNAME>
+  <DESCRIPTION>Náhradní duše do brašny. Rozměr vyberte podle čísla na boku pláště.</DESCRIPTION>
+  <URL>https://example.com/zbozi/duse-galuskovy/?varianta=2</URL>
+  <IMGURL>https://example.com/foto/duse-galuskovy.jpg</IMGURL>
+  <PRICE_VAT>119</PRICE_VAT>
+  <CATEGORYTEXT>Heureka.cz | Sport a outdoor | Sporty | Cyklistika | Komponenty na kolo | Duše na kolo</CATEGORYTEXT>
+  <DELIVERY_DATE>1</DELIVERY_DATE>
+  <DELIVERY><DELIVERY_ID>ZASILKOVNA</DELIVERY_ID><DELIVERY_PRICE>79</DELIVERY_PRICE><DELIVERY_PRICE_COD>118</DELIVERY_PRICE_COD></DELIVERY>
+  <DELIVERY><DELIVERY_ID>PPL</DELIVERY_ID><DELIVERY_PRICE>109</DELIVERY_PRICE><DELIVERY_PRICE_COD>148</DELIVERY_PRICE_COD></DELIVERY>
+  <ITEMGROUP_ID>duse-galuskovy</ITEMGROUP_ID>
+  <PARAM><PARAM_NAME>Rozměr</PARAM_NAME><VAL>28″</VAL></PARAM>
+  <PARAM><PARAM_NAME>Ventilek</PARAM_NAME><VAL>galuskový, 42 mm</VAL></PARAM>
+  <PARAM><PARAM_NAME>Materiál</PARAM_NAME><VAL>butyl</VAL></PARAM>
+</SHOPITEM>
+<SHOPITEM>
+  <ITEM_ID>duse-galuskovy-3</ITEM_ID>
+  <PRODUCTNAME>Duše s galuskovým ventilkem 29″</PRODUCTNAME>
+  <DESCRIPTION>Náhradní duše do brašny. Rozměr vyberte podle čísla na boku pláště.</DESCRIPTION>
+  <URL>https://example.com/zbozi/duse-galuskovy/?varianta=3</URL>
+  <IMGURL>https://example.com/foto/duse-galuskovy.jpg</IMGURL>
+  <PRICE_VAT>129</PRICE_VAT>
+  <CATEGORYTEXT>Heureka.cz | Sport a outdoor | Sporty | Cyklistika | Komponenty na kolo | Duše na kolo</CATEGORYTEXT>
+  <DELIVERY_DATE>1</DELIVERY_DATE>
+  <DELIVERY><DELIVERY_ID>ZASILKOVNA</DELIVERY_ID><DELIVERY_PRICE>79</DELIVERY_PRICE><DELIVERY_PRICE_COD>118</DELIVERY_PRICE_COD></DELIVERY>
+  <DELIVERY><DELIVERY_ID>PPL</DELIVERY_ID><DELIVERY_PRICE>109</DELIVERY_PRICE><DELIVERY_PRICE_COD>148</DELIVERY_PRICE_COD></DELIVERY>
+  <ITEMGROUP_ID>duse-galuskovy</ITEMGROUP_ID>
+  <PARAM><PARAM_NAME>Rozměr</PARAM_NAME><VAL>29″</VAL></PARAM>
+  <PARAM><PARAM_NAME>Ventilek</PARAM_NAME><VAL>galuskový, 42 mm</VAL></PARAM>
+  <PARAM><PARAM_NAME>Materiál</PARAM_NAME><VAL>butyl</VAL></PARAM>
+</SHOPITEM>
+<SHOPITEM>
+  <ITEM_ID>duse-auto-1</ITEM_ID>
+  <PRODUCTNAME>Duše s autoventilkem 28″</PRODUCTNAME>
+  <DESCRIPTION>Široký ventilek, na který pasuje běžná autopumpička.</DESCRIPTION>
+  <URL>https://example.com/zbozi/duse-auto/?varianta=1</URL>
+  <IMGURL>https://example.com/foto/duse-auto.jpg</IMGURL>
+  <PRICE_VAT>115</PRICE_VAT>
+  <CATEGORYTEXT>Heureka.cz | Sport a outdoor | Sporty | Cyklistika | Komponenty na kolo | Duše na kolo</CATEGORYTEXT>
+  <DELIVERY_DATE>1</DELIVERY_DATE>
+  <DELIVERY><DELIVERY_ID>ZASILKOVNA</DELIVERY_ID><DELIVERY_PRICE>79</DELIVERY_PRICE><DELIVERY_PRICE_COD>118</DELIVERY_PRICE_COD></DELIVERY>
+  <DELIVERY><DELIVERY_ID>PPL</DELIVERY_ID><DELIVERY_PRICE>109</DELIVERY_PRICE><DELIVERY_PRICE_COD>148</DELIVERY_PRICE_COD></DELIVERY>
+  <ITEMGROUP_ID>duse-auto</ITEMGROUP_ID>
+  <PARAM><PARAM_NAME>Rozměr</PARAM_NAME><VAL>28″</VAL></PARAM>
+  <PARAM><PARAM_NAME>Ventilek</PARAM_NAME><VAL>auto, 40 mm</VAL></PARAM>
+  <PARAM><PARAM_NAME>Materiál</PARAM_NAME><VAL>butyl</VAL></PARAM>
+</SHOPITEM>
+<SHOPITEM>
+  <ITEM_ID>duse-auto-2</ITEM_ID>
+  <PRODUCTNAME>Duše s autoventilkem 29″</PRODUCTNAME>
+  <DESCRIPTION>Široký ventilek, na který pasuje běžná autopumpička.</DESCRIPTION>
+  <URL>https://example.com/zbozi/duse-auto/?varianta=2</URL>
+  <IMGURL>https://example.com/foto/duse-auto.jpg</IMGURL>
+  <PRICE_VAT>125</PRICE_VAT>
+  <CATEGORYTEXT>Heureka.cz | Sport a outdoor | Sporty | Cyklistika | Komponenty na kolo | Duše na kolo</CATEGORYTEXT>
+  <DELIVERY_DATE>5</DELIVERY_DATE>
+  <DELIVERY><DELIVERY_ID>ZASILKOVNA</DELIVERY_ID><DELIVERY_PRICE>79</DELIVERY_PRICE><DELIVERY_PRICE_COD>118</DELIVERY_PRICE_COD></DELIVERY>
+  <DELIVERY><DELIVERY_ID>PPL</DELIVERY_ID><DELIVERY_PRICE>109</DELIVERY_PRICE><DELIVERY_PRICE_COD>148</DELIVERY_PRICE_COD></DELIVERY>
+  <ITEMGROUP_ID>duse-auto</ITEMGROUP_ID>
+  <PARAM><PARAM_NAME>Rozměr</PARAM_NAME><VAL>29″</VAL></PARAM>
+  <PARAM><PARAM_NAME>Ventilek</PARAM_NAME><VAL>auto, 40 mm</VAL></PARAM>
+  <PARAM><PARAM_NAME>Materiál</PARAM_NAME><VAL>butyl</VAL></PARAM>
+</SHOPITEM>
+<SHOPITEM>
+  <ITEM_ID>retez-tah-1</ITEM_ID>
+  <PRODUCTNAME>Řetěz Tah 9 převodů</PRODUCTNAME>
+  <DESCRIPTION>Počet převodů musí odpovídat počtu koleček na kazetě. Přebytečné články se zkrátí nýtovačem.</DESCRIPTION>
+  <URL>https://example.com/zbozi/retez-tah/?varianta=1</URL>
+  <IMGURL>https://example.com/foto/retez-tah.jpg</IMGURL>
+  <PRICE_VAT>349</PRICE_VAT>
+  <CATEGORYTEXT>Heureka.cz | Sport a outdoor | Sporty | Cyklistika | Komponenty na kolo | Komponenty pro pohon kol | Řetězy na kolo</CATEGORYTEXT>
+  <DELIVERY_DATE>1</DELIVERY_DATE>
+  <DELIVERY><DELIVERY_ID>ZASILKOVNA</DELIVERY_ID><DELIVERY_PRICE>79</DELIVERY_PRICE><DELIVERY_PRICE_COD>118</DELIVERY_PRICE_COD></DELIVERY>
+  <DELIVERY><DELIVERY_ID>PPL</DELIVERY_ID><DELIVERY_PRICE>109</DELIVERY_PRICE><DELIVERY_PRICE_COD>148</DELIVERY_PRICE_COD></DELIVERY>
+  <ITEMGROUP_ID>retez-tah</ITEMGROUP_ID>
+  <PARAM><PARAM_NAME>Převody</PARAM_NAME><VAL>9 převodů</VAL></PARAM>
+  <PARAM><PARAM_NAME>Počet článků</PARAM_NAME><VAL>118</VAL></PARAM>
+  <PARAM><PARAM_NAME>Spojka</PARAM_NAME><VAL>v balení</VAL></PARAM>
+</SHOPITEM>
+<SHOPITEM>
+  <ITEM_ID>retez-tah-2</ITEM_ID>
+  <PRODUCTNAME>Řetěz Tah 10 převodů</PRODUCTNAME>
+  <DESCRIPTION>Počet převodů musí odpovídat počtu koleček na kazetě. Přebytečné články se zkrátí nýtovačem.</DESCRIPTION>
+  <URL>https://example.com/zbozi/retez-tah/?varianta=2</URL>
+  <IMGURL>https://example.com/foto/retez-tah.jpg</IMGURL>
+  <PRICE_VAT>399</PRICE_VAT>
+  <CATEGORYTEXT>Heureka.cz | Sport a outdoor | Sporty | Cyklistika | Komponenty na kolo | Komponenty pro pohon kol | Řetězy na kolo</CATEGORYTEXT>
+  <DELIVERY_DATE>1</DELIVERY_DATE>
+  <DELIVERY><DELIVERY_ID>ZASILKOVNA</DELIVERY_ID><DELIVERY_PRICE>79</DELIVERY_PRICE><DELIVERY_PRICE_COD>118</DELIVERY_PRICE_COD></DELIVERY>
+  <DELIVERY><DELIVERY_ID>PPL</DELIVERY_ID><DELIVERY_PRICE>109</DELIVERY_PRICE><DELIVERY_PRICE_COD>148</DELIVERY_PRICE_COD></DELIVERY>
+  <ITEMGROUP_ID>retez-tah</ITEMGROUP_ID>
+  <PARAM><PARAM_NAME>Převody</PARAM_NAME><VAL>10 převodů</VAL></PARAM>
+  <PARAM><PARAM_NAME>Počet článků</PARAM_NAME><VAL>118</VAL></PARAM>
+  <PARAM><PARAM_NAME>Spojka</PARAM_NAME><VAL>v balení</VAL></PARAM>
+</SHOPITEM>
+<SHOPITEM>
+  <ITEM_ID>retez-tah-3</ITEM_ID>
+  <PRODUCTNAME>Řetěz Tah 11 převodů</PRODUCTNAME>
+  <DESCRIPTION>Počet převodů musí odpovídat počtu koleček na kazetě. Přebytečné články se zkrátí nýtovačem.</DESCRIPTION>
+  <URL>https://example.com/zbozi/retez-tah/?varianta=3</URL>
+  <IMGURL>https://example.com/foto/retez-tah.jpg</IMGURL>
+  <PRICE_VAT>549</PRICE_VAT>
+  <CATEGORYTEXT>Heureka.cz | Sport a outdoor | Sporty | Cyklistika | Komponenty na kolo | Komponenty pro pohon kol | Řetězy na kolo</CATEGORYTEXT>
+  <DELIVERY_DATE>1</DELIVERY_DATE>
+  <DELIVERY><DELIVERY_ID>ZASILKOVNA</DELIVERY_ID><DELIVERY_PRICE>79</DELIVERY_PRICE><DELIVERY_PRICE_COD>118</DELIVERY_PRICE_COD></DELIVERY>
+  <DELIVERY><DELIVERY_ID>PPL</DELIVERY_ID><DELIVERY_PRICE>109</DELIVERY_PRICE><DELIVERY_PRICE_COD>148</DELIVERY_PRICE_COD></DELIVERY>
+  <ITEMGROUP_ID>retez-tah</ITEMGROUP_ID>
+  <PARAM><PARAM_NAME>Převody</PARAM_NAME><VAL>11 převodů</VAL></PARAM>
+  <PARAM><PARAM_NAME>Počet článků</PARAM_NAME><VAL>118</VAL></PARAM>
+  <PARAM><PARAM_NAME>Spojka</PARAM_NAME><VAL>v balení</VAL></PARAM>
+</SHOPITEM>
+<SHOPITEM>
+  <ITEM_ID>retez-tah-4</ITEM_ID>
+  <PRODUCTNAME>Řetěz Tah 12 převodů</PRODUCTNAME>
+  <DESCRIPTION>Počet převodů musí odpovídat počtu koleček na kazetě. Přebytečné články se zkrátí nýtovačem.</DESCRIPTION>
+  <URL>https://example.com/zbozi/retez-tah/?varianta=4</URL>
+  <IMGURL>https://example.com/foto/retez-tah.jpg</IMGURL>
+  <PRICE_VAT>690</PRICE_VAT>
+  <CATEGORYTEXT>Heureka.cz | Sport a outdoor | Sporty | Cyklistika | Komponenty na kolo | Komponenty pro pohon kol | Řetězy na kolo</CATEGORYTEXT>
+  <DELIVERY_DATE>1</DELIVERY_DATE>
+  <DELIVERY><DELIVERY_ID>ZASILKOVNA</DELIVERY_ID><DELIVERY_PRICE>79</DELIVERY_PRICE><DELIVERY_PRICE_COD>118</DELIVERY_PRICE_COD></DELIVERY>
+  <DELIVERY><DELIVERY_ID>PPL</DELIVERY_ID><DELIVERY_PRICE>109</DELIVERY_PRICE><DELIVERY_PRICE_COD>148</DELIVERY_PRICE_COD></DELIVERY>
+  <ITEMGROUP_ID>retez-tah</ITEMGROUP_ID>
+  <PARAM><PARAM_NAME>Převody</PARAM_NAME><VAL>12 převodů</VAL></PARAM>
+  <PARAM><PARAM_NAME>Počet článků</PARAM_NAME><VAL>118</VAL></PARAM>
+  <PARAM><PARAM_NAME>Spojka</PARAM_NAME><VAL>v balení</VAL></PARAM>
+</SHOPITEM>
+<SHOPITEM>
+  <ITEM_ID>kazeta-kopec-1</ITEM_ID>
+  <PRODUCTNAME>Kazeta Kopec 10 převodů, 11–42</PRODUCTNAME>
+  <DESCRIPTION>Velké největší kolečko pomůže v kopci. Ověřte, že ho zvládne vaše přehazovačka.</DESCRIPTION>
+  <URL>https://example.com/zbozi/kazeta-kopec/?varianta=1</URL>
+  <IMGURL>https://example.com/foto/kazeta-kopec.jpg</IMGURL>
+  <PRICE_VAT>1290</PRICE_VAT>
+  <CATEGORYTEXT>Heureka.cz | Sport a outdoor | Sporty | Cyklistika | Komponenty na kolo | Převody na kolo | Kazety na kolo</CATEGORYTEXT>
+  <DELIVERY_DATE>1</DELIVERY_DATE>
+  <DELIVERY><DELIVERY_ID>ZASILKOVNA</DELIVERY_ID><DELIVERY_PRICE>79</DELIVERY_PRICE><DELIVERY_PRICE_COD>118</DELIVERY_PRICE_COD></DELIVERY>
+  <DELIVERY><DELIVERY_ID>PPL</DELIVERY_ID><DELIVERY_PRICE>109</DELIVERY_PRICE><DELIVERY_PRICE_COD>148</DELIVERY_PRICE_COD></DELIVERY>
+  <ITEMGROUP_ID>kazeta-kopec</ITEMGROUP_ID>
+  <PARAM><PARAM_NAME>Rozsah</PARAM_NAME><VAL>10 převodů, 11–42</VAL></PARAM>
+  <PARAM><PARAM_NAME>Materiál</PARAM_NAME><VAL>ocel, největší kolečko hliník</VAL></PARAM>
+</SHOPITEM>
+<SHOPITEM>
+  <ITEM_ID>kazeta-kopec-2</ITEM_ID>
+  <PRODUCTNAME>Kazeta Kopec 11 převodů, 11–46</PRODUCTNAME>
+  <DESCRIPTION>Velké největší kolečko pomůže v kopci. Ověřte, že ho zvládne vaše přehazovačka.</DESCRIPTION>
+  <URL>https://example.com/zbozi/kazeta-kopec/?varianta=2</URL>
+  <IMGURL>https://example.com/foto/kazeta-kopec.jpg</IMGURL>
+  <PRICE_VAT>1690</PRICE_VAT>
+  <CATEGORYTEXT>Heureka.cz | Sport a outdoor | Sporty | Cyklistika | Komponenty na kolo | Převody na kolo | Kazety na kolo</CATEGORYTEXT>
+  <DELIVERY_DATE>1</DELIVERY_DATE>
+  <DELIVERY><DELIVERY_ID>ZASILKOVNA</DELIVERY_ID><DELIVERY_PRICE>79</DELIVERY_PRICE><DELIVERY_PRICE_COD>118</DELIVERY_PRICE_COD></DELIVERY>
+  <DELIVERY><DELIVERY_ID>PPL</DELIVERY_ID><DELIVERY_PRICE>109</DELIVERY_PRICE><DELIVERY_PRICE_COD>148</DELIVERY_PRICE_COD></DELIVERY>
+  <ITEMGROUP_ID>kazeta-kopec</ITEMGROUP_ID>
+  <PARAM><PARAM_NAME>Rozsah</PARAM_NAME><VAL>11 převodů, 11–46</VAL></PARAM>
+  <PARAM><PARAM_NAME>Materiál</PARAM_NAME><VAL>ocel, největší kolečko hliník</VAL></PARAM>
+</SHOPITEM>
+<SHOPITEM>
+  <ITEM_ID>kazeta-kopec-3</ITEM_ID>
+  <PRODUCTNAME>Kazeta Kopec 12 převodů, 11–50</PRODUCTNAME>
+  <DESCRIPTION>Velké největší kolečko pomůže v kopci. Ověřte, že ho zvládne vaše přehazovačka.</DESCRIPTION>
+  <URL>https://example.com/zbozi/kazeta-kopec/?varianta=3</URL>
+  <IMGURL>https://example.com/foto/kazeta-kopec.jpg</IMGURL>
+  <PRICE_VAT>2290</PRICE_VAT>
+  <CATEGORYTEXT>Heureka.cz | Sport a outdoor | Sporty | Cyklistika | Komponenty na kolo | Převody na kolo | Kazety na kolo</CATEGORYTEXT>
+  <DELIVERY_DATE>1</DELIVERY_DATE>
+  <DELIVERY><DELIVERY_ID>ZASILKOVNA</DELIVERY_ID><DELIVERY_PRICE>79</DELIVERY_PRICE><DELIVERY_PRICE_COD>118</DELIVERY_PRICE_COD></DELIVERY>
+  <DELIVERY><DELIVERY_ID>PPL</DELIVERY_ID><DELIVERY_PRICE>109</DELIVERY_PRICE><DELIVERY_PRICE_COD>148</DELIVERY_PRICE_COD></DELIVERY>
+  <ITEMGROUP_ID>kazeta-kopec</ITEMGROUP_ID>
+  <PARAM><PARAM_NAME>Rozsah</PARAM_NAME><VAL>12 převodů, 11–50</VAL></PARAM>
+  <PARAM><PARAM_NAME>Materiál</PARAM_NAME><VAL>ocel, největší kolečko hliník</VAL></PARAM>
+</SHOPITEM>
+<SHOPITEM>
+  <ITEM_ID>kazeta-rovina-1</ITEM_ID>
+  <PRODUCTNAME>Kazeta Rovina 9 převodů, 11–32</PRODUCTNAME>
+  <DESCRIPTION>Malé skoky mezi převody pro plynulé šlapání na silnici a trekovém kole.</DESCRIPTION>
+  <URL>https://example.com/zbozi/kazeta-rovina/?varianta=1</URL>
+  <IMGURL>https://example.com/foto/kazeta-rovina.jpg</IMGURL>
+  <PRICE_VAT>690</PRICE_VAT>
+  <CATEGORYTEXT>Heureka.cz | Sport a outdoor | Sporty | Cyklistika | Komponenty na kolo | Převody na kolo | Kazety na kolo</CATEGORYTEXT>
+  <DELIVERY_DATE>1</DELIVERY_DATE>
+  <DELIVERY><DELIVERY_ID>ZASILKOVNA</DELIVERY_ID><DELIVERY_PRICE>79</DELIVERY_PRICE><DELIVERY_PRICE_COD>118</DELIVERY_PRICE_COD></DELIVERY>
+  <DELIVERY><DELIVERY_ID>PPL</DELIVERY_ID><DELIVERY_PRICE>109</DELIVERY_PRICE><DELIVERY_PRICE_COD>148</DELIVERY_PRICE_COD></DELIVERY>
+  <ITEMGROUP_ID>kazeta-rovina</ITEMGROUP_ID>
+  <PARAM><PARAM_NAME>Rozsah</PARAM_NAME><VAL>9 převodů, 11–32</VAL></PARAM>
+  <PARAM><PARAM_NAME>Materiál</PARAM_NAME><VAL>ocel</VAL></PARAM>
+</SHOPITEM>
+<SHOPITEM>
+  <ITEM_ID>kazeta-rovina-2</ITEM_ID>
+  <PRODUCTNAME>Kazeta Rovina 10 převodů, 11–34</PRODUCTNAME>
+  <DESCRIPTION>Malé skoky mezi převody pro plynulé šlapání na silnici a trekovém kole.</DESCRIPTION>
+  <URL>https://example.com/zbozi/kazeta-rovina/?varianta=2</URL>
+  <IMGURL>https://example.com/foto/kazeta-rovina.jpg</IMGURL>
+  <PRICE_VAT>890</PRICE_VAT>
+  <CATEGORYTEXT>Heureka.cz | Sport a outdoor | Sporty | Cyklistika | Komponenty na kolo | Převody na kolo | Kazety na kolo</CATEGORYTEXT>
+  <DELIVERY_DATE>1</DELIVERY_DATE>
+  <DELIVERY><DELIVERY_ID>ZASILKOVNA</DELIVERY_ID><DELIVERY_PRICE>79</DELIVERY_PRICE><DELIVERY_PRICE_COD>118</DELIVERY_PRICE_COD></DELIVERY>
+  <DELIVERY><DELIVERY_ID>PPL</DELIVERY_ID><DELIVERY_PRICE>109</DELIVERY_PRICE><DELIVERY_PRICE_COD>148</DELIVERY_PRICE_COD></DELIVERY>
+  <ITEMGROUP_ID>kazeta-rovina</ITEMGROUP_ID>
+  <PARAM><PARAM_NAME>Rozsah</PARAM_NAME><VAL>10 převodů, 11–34</VAL></PARAM>
+  <PARAM><PARAM_NAME>Materiál</PARAM_NAME><VAL>ocel</VAL></PARAM>
+</SHOPITEM>
+<SHOPITEM>
+  <ITEM_ID>desticky-ticho-1</ITEM_ID>
+  <PRODUCTNAME>Brzdové destičky Ticho Tvar A</PRODUCTNAME>
+  <DESCRIPTION>Měkčí směs brzdí tiše a šetří kotouč. V blátě se opotřebí rychleji než kovová.</DESCRIPTION>
+  <URL>https://example.com/zbozi/desticky-ticho/?varianta=1</URL>
+  <IMGURL>https://example.com/foto/desticky-ticho.jpg</IMGURL>
+  <PRICE_VAT>219</PRICE_VAT>
+  <CATEGORYTEXT>Heureka.cz | Sport a outdoor | Sporty | Cyklistika | Komponenty na kolo | Ovládání na kolo | Brzdy na kolo | Brzdové destičky na kolo</CATEGORYTEXT>
+  <DELIVERY_DATE>1</DELIVERY_DATE>
+  <DELIVERY><DELIVERY_ID>ZASILKOVNA</DELIVERY_ID><DELIVERY_PRICE>79</DELIVERY_PRICE><DELIVERY_PRICE_COD>118</DELIVERY_PRICE_COD></DELIVERY>
+  <DELIVERY><DELIVERY_ID>PPL</DELIVERY_ID><DELIVERY_PRICE>109</DELIVERY_PRICE><DELIVERY_PRICE_COD>148</DELIVERY_PRICE_COD></DELIVERY>
+  <ITEMGROUP_ID>desticky-ticho</ITEMGROUP_ID>
+  <PARAM><PARAM_NAME>Tvar</PARAM_NAME><VAL>Tvar A</VAL></PARAM>
+  <PARAM><PARAM_NAME>Směs</PARAM_NAME><VAL>organická</VAL></PARAM>
+  <PARAM><PARAM_NAME>Balení</PARAM_NAME><VAL>1 pár s pružinou</VAL></PARAM>
+</SHOPITEM>
+<SHOPITEM>
+  <ITEM_ID>desticky-ticho-2</ITEM_ID>
+  <PRODUCTNAME>Brzdové destičky Ticho Tvar B</PRODUCTNAME>
+  <DESCRIPTION>Měkčí směs brzdí tiše a šetří kotouč. V blátě se opotřebí rychleji než kovová.</DESCRIPTION>
+  <URL>https://example.com/zbozi/desticky-ticho/?varianta=2</URL>
+  <IMGURL>https://example.com/foto/desticky-ticho.jpg</IMGURL>
+  <PRICE_VAT>239</PRICE_VAT>
+  <CATEGORYTEXT>Heureka.cz | Sport a outdoor | Sporty | Cyklistika | Komponenty na kolo | Ovládání na kolo | Brzdy na kolo | Brzdové destičky na kolo</CATEGORYTEXT>
+  <DELIVERY_DATE>1</DELIVERY_DATE>
+  <DELIVERY><DELIVERY_ID>ZASILKOVNA</DELIVERY_ID><DELIVERY_PRICE>79</DELIVERY_PRICE><DELIVERY_PRICE_COD>118</DELIVERY_PRICE_COD></DELIVERY>
+  <DELIVERY><DELIVERY_ID>PPL</DELIVERY_ID><DELIVERY_PRICE>109</DELIVERY_PRICE><DELIVERY_PRICE_COD>148</DELIVERY_PRICE_COD></DELIVERY>
+  <ITEMGROUP_ID>desticky-ticho</ITEMGROUP_ID>
+  <PARAM><PARAM_NAME>Tvar</PARAM_NAME><VAL>Tvar B</VAL></PARAM>
+  <PARAM><PARAM_NAME>Směs</PARAM_NAME><VAL>organická</VAL></PARAM>
+  <PARAM><PARAM_NAME>Balení</PARAM_NAME><VAL>1 pár s pružinou</VAL></PARAM>
+</SHOPITEM>
+<SHOPITEM>
+  <ITEM_ID>desticky-sjezd-1</ITEM_ID>
+  <PRODUCTNAME>Brzdové destičky Sjezd Tvar A</PRODUCTNAME>
+  <DESCRIPTION>Kovová směs vydrží vyšší teplotu a mokro. Může být hlučnější.</DESCRIPTION>
+  <URL>https://example.com/zbozi/desticky-sjezd/?varianta=1</URL>
+  <IMGURL>https://example.com/foto/desticky-sjezd.jpg</IMGURL>
+  <PRICE_VAT>289</PRICE_VAT>
+  <CATEGORYTEXT>Heureka.cz | Sport a outdoor | Sporty | Cyklistika | Komponenty na kolo | Ovládání na kolo | Brzdy na kolo | Brzdové destičky na kolo</CATEGORYTEXT>
+  <DELIVERY_DATE>1</DELIVERY_DATE>
+  <DELIVERY><DELIVERY_ID>ZASILKOVNA</DELIVERY_ID><DELIVERY_PRICE>79</DELIVERY_PRICE><DELIVERY_PRICE_COD>118</DELIVERY_PRICE_COD></DELIVERY>
+  <DELIVERY><DELIVERY_ID>PPL</DELIVERY_ID><DELIVERY_PRICE>109</DELIVERY_PRICE><DELIVERY_PRICE_COD>148</DELIVERY_PRICE_COD></DELIVERY>
+  <ITEMGROUP_ID>desticky-sjezd</ITEMGROUP_ID>
+  <PARAM><PARAM_NAME>Tvar</PARAM_NAME><VAL>Tvar A</VAL></PARAM>
+  <PARAM><PARAM_NAME>Směs</PARAM_NAME><VAL>kovová</VAL></PARAM>
+  <PARAM><PARAM_NAME>Balení</PARAM_NAME><VAL>1 pár s pružinou</VAL></PARAM>
+</SHOPITEM>
+<SHOPITEM>
+  <ITEM_ID>desticky-sjezd-2</ITEM_ID>
+  <PRODUCTNAME>Brzdové destičky Sjezd Tvar B</PRODUCTNAME>
+  <DESCRIPTION>Kovová směs vydrží vyšší teplotu a mokro. Může být hlučnější.</DESCRIPTION>
+  <URL>https://example.com/zbozi/desticky-sjezd/?varianta=2</URL>
+  <IMGURL>https://example.com/foto/desticky-sjezd.jpg</IMGURL>
+  <PRICE_VAT>299</PRICE_VAT>
+  <CATEGORYTEXT>Heureka.cz | Sport a outdoor | Sporty | Cyklistika | Komponenty na kolo | Ovládání na kolo | Brzdy na kolo | Brzdové destičky na kolo</CATEGORYTEXT>
+  <DELIVERY_DATE>5</DELIVERY_DATE>
+  <DELIVERY><DELIVERY_ID>ZASILKOVNA</DELIVERY_ID><DELIVERY_PRICE>79</DELIVERY_PRICE><DELIVERY_PRICE_COD>118</DELIVERY_PRICE_COD></DELIVERY>
+  <DELIVERY><DELIVERY_ID>PPL</DELIVERY_ID><DELIVERY_PRICE>109</DELIVERY_PRICE><DELIVERY_PRICE_COD>148</DELIVERY_PRICE_COD></DELIVERY>
+  <ITEMGROUP_ID>desticky-sjezd</ITEMGROUP_ID>
+  <PARAM><PARAM_NAME>Tvar</PARAM_NAME><VAL>Tvar B</VAL></PARAM>
+  <PARAM><PARAM_NAME>Směs</PARAM_NAME><VAL>kovová</VAL></PARAM>
+  <PARAM><PARAM_NAME>Balení</PARAM_NAME><VAL>1 pár s pružinou</VAL></PARAM>
+</SHOPITEM>
+<SHOPITEM>
+  <ITEM_ID>pedaly-plosina-1</ITEM_ID>
+  <PRODUCTNAME>Pedály Plošina</PRODUCTNAME>
+  <DESCRIPTION>Na běžné boty. Piny drží podrážku i za mokra.</DESCRIPTION>
+  <URL>https://example.com/zbozi/pedaly-plosina/?varianta=1</URL>
+  <IMGURL>https://example.com/foto/pedaly-plosina.jpg</IMGURL>
+  <PRICE_VAT>890</PRICE_VAT>
+  <CATEGORYTEXT>Heureka.cz | Sport a outdoor | Sporty | Cyklistika | Komponenty na kolo | Komponenty pro pohon kol | Pedály na kolo</CATEGORYTEXT>
+  <DELIVERY_DATE>1</DELIVERY_DATE>
+  <DELIVERY><DELIVERY_ID>ZASILKOVNA</DELIVERY_ID><DELIVERY_PRICE>79</DELIVERY_PRICE><DELIVERY_PRICE_COD>118</DELIVERY_PRICE_COD></DELIVERY>
+  <DELIVERY><DELIVERY_ID>PPL</DELIVERY_ID><DELIVERY_PRICE>109</DELIVERY_PRICE><DELIVERY_PRICE_COD>148</DELIVERY_PRICE_COD></DELIVERY>
+  <PARAM><PARAM_NAME>Materiál</PARAM_NAME><VAL>hliník</VAL></PARAM>
+  <PARAM><PARAM_NAME>Závit</PARAM_NAME><VAL>9/16″</VAL></PARAM>
+</SHOPITEM>
+<SHOPITEM>
+  <ITEM_ID>sedlo-vylet-1</ITEM_ID>
+  <PRODUCTNAME>Sedlo Výlet 145 mm</PRODUCTNAME>
+  <DESCRIPTION>Středně měkké sedlo s odlehčením uprostřed. Šířku vybírejte podle rozteče sedacích kostí.</DESCRIPTION>
+  <URL>https://example.com/zbozi/sedlo-vylet/?varianta=1</URL>
+  <IMGURL>https://example.com/foto/sedlo-vylet.jpg</IMGURL>
+  <PRICE_VAT>990</PRICE_VAT>
+  <CATEGORYTEXT>Heureka.cz | Sport a outdoor | Sporty | Cyklistika | Komponenty na kolo | Sedla na kolo</CATEGORYTEXT>
+  <DELIVERY_DATE>1</DELIVERY_DATE>
+  <DELIVERY><DELIVERY_ID>ZASILKOVNA</DELIVERY_ID><DELIVERY_PRICE>79</DELIVERY_PRICE><DELIVERY_PRICE_COD>118</DELIVERY_PRICE_COD></DELIVERY>
+  <DELIVERY><DELIVERY_ID>PPL</DELIVERY_ID><DELIVERY_PRICE>109</DELIVERY_PRICE><DELIVERY_PRICE_COD>148</DELIVERY_PRICE_COD></DELIVERY>
+  <ITEMGROUP_ID>sedlo-vylet</ITEMGROUP_ID>
+  <PARAM><PARAM_NAME>Šířka</PARAM_NAME><VAL>145 mm</VAL></PARAM>
+  <PARAM><PARAM_NAME>Ližiny</PARAM_NAME><VAL>ocelové, 7 mm</VAL></PARAM>
+</SHOPITEM>
+<SHOPITEM>
+  <ITEM_ID>sedlo-vylet-2</ITEM_ID>
+  <PRODUCTNAME>Sedlo Výlet 160 mm</PRODUCTNAME>
+  <DESCRIPTION>Středně měkké sedlo s odlehčením uprostřed. Šířku vybírejte podle rozteče sedacích kostí.</DESCRIPTION>
+  <URL>https://example.com/zbozi/sedlo-vylet/?varianta=2</URL>
+  <IMGURL>https://example.com/foto/sedlo-vylet.jpg</IMGURL>
+  <PRICE_VAT>990</PRICE_VAT>
+  <CATEGORYTEXT>Heureka.cz | Sport a outdoor | Sporty | Cyklistika | Komponenty na kolo | Sedla na kolo</CATEGORYTEXT>
+  <DELIVERY_DATE>1</DELIVERY_DATE>
+  <DELIVERY><DELIVERY_ID>ZASILKOVNA</DELIVERY_ID><DELIVERY_PRICE>79</DELIVERY_PRICE><DELIVERY_PRICE_COD>118</DELIVERY_PRICE_COD></DELIVERY>
+  <DELIVERY><DELIVERY_ID>PPL</DELIVERY_ID><DELIVERY_PRICE>109</DELIVERY_PRICE><DELIVERY_PRICE_COD>148</DELIVERY_PRICE_COD></DELIVERY>
+  <ITEMGROUP_ID>sedlo-vylet</ITEMGROUP_ID>
+  <PARAM><PARAM_NAME>Šířka</PARAM_NAME><VAL>160 mm</VAL></PARAM>
+  <PARAM><PARAM_NAME>Ližiny</PARAM_NAME><VAL>ocelové, 7 mm</VAL></PARAM>
+</SHOPITEM>
+<SHOPITEM>
+  <ITEM_ID>gripy-objimka-1</ITEM_ID>
+  <PRODUCTNAME>Gripy s objímkou</PRODUCTNAME>
+  <DESCRIPTION>Utahují se jedním šroubem, nasadíte je bez lepidla.</DESCRIPTION>
+  <URL>https://example.com/zbozi/gripy-objimka/?varianta=1</URL>
+  <IMGURL>https://example.com/foto/gripy-objimka.jpg</IMGURL>
+  <PRICE_VAT>329</PRICE_VAT>
+  <CATEGORYTEXT>Heureka.cz | Sport a outdoor | Sporty | Cyklistika | Komponenty na kolo | Ovládání na kolo | Cyklistické gripy a omotávky</CATEGORYTEXT>
+  <DELIVERY_DATE>1</DELIVERY_DATE>
+  <DELIVERY><DELIVERY_ID>ZASILKOVNA</DELIVERY_ID><DELIVERY_PRICE>79</DELIVERY_PRICE><DELIVERY_PRICE_COD>118</DELIVERY_PRICE_COD></DELIVERY>
+  <DELIVERY><DELIVERY_ID>PPL</DELIVERY_ID><DELIVERY_PRICE>109</DELIVERY_PRICE><DELIVERY_PRICE_COD>148</DELIVERY_PRICE_COD></DELIVERY>
+  <PARAM><PARAM_NAME>Délka</PARAM_NAME><VAL>130 mm</VAL></PARAM>
+  <PARAM><PARAM_NAME>Průměr řídítek</PARAM_NAME><VAL>22,2 mm</VAL></PARAM>
+</SHOPITEM>
+<SHOPITEM>
+  <ITEM_ID>svetlo-predni-1</ITEM_ID>
+  <PRODUCTNAME>Přední světlo 600 lm</PRODUCTNAME>
+  <DESCRIPTION>Na neosvětlenou cestu i do města. Držák jde sundat bez nářadí.</DESCRIPTION>
+  <URL>https://example.com/zbozi/svetlo-predni/?varianta=1</URL>
+  <IMGURL>https://example.com/foto/svetlo-predni.jpg</IMGURL>
+  <PRICE_VAT>1090</PRICE_VAT>
+  <CATEGORYTEXT>Heureka.cz | Sport a outdoor | Sporty | Cyklistika | Příslušenství na kolo | Světla na kolo</CATEGORYTEXT>
+  <DELIVERY_DATE>1</DELIVERY_DATE>
+  <DELIVERY><DELIVERY_ID>ZASILKOVNA</DELIVERY_ID><DELIVERY_PRICE>79</DELIVERY_PRICE><DELIVERY_PRICE_COD>118</DELIVERY_PRICE_COD></DELIVERY>
+  <DELIVERY><DELIVERY_ID>PPL</DELIVERY_ID><DELIVERY_PRICE>109</DELIVERY_PRICE><DELIVERY_PRICE_COD>148</DELIVERY_PRICE_COD></DELIVERY>
+  <PARAM><PARAM_NAME>Výkon</PARAM_NAME><VAL>600 lm</VAL></PARAM>
+  <PARAM><PARAM_NAME>Výdrž</PARAM_NAME><VAL>2 h naplno, 9 h úsporně</VAL></PARAM>
+</SHOPITEM>
+<SHOPITEM>
+  <ITEM_ID>svetlo-zadni-1</ITEM_ID>
+  <PRODUCTNAME>Zadní světlo s brzdovým režimem</PRODUCTNAME>
+  <DESCRIPTION>Připnete ho na sedlovku nebo brašnu.</DESCRIPTION>
+  <URL>https://example.com/zbozi/svetlo-zadni/?varianta=1</URL>
+  <IMGURL>https://example.com/foto/svetlo-zadni.jpg</IMGURL>
+  <PRICE_VAT>590</PRICE_VAT>
+  <CATEGORYTEXT>Heureka.cz | Sport a outdoor | Sporty | Cyklistika | Příslušenství na kolo | Světla na kolo</CATEGORYTEXT>
+  <DELIVERY_DATE>5</DELIVERY_DATE>
+  <DELIVERY><DELIVERY_ID>ZASILKOVNA</DELIVERY_ID><DELIVERY_PRICE>79</DELIVERY_PRICE><DELIVERY_PRICE_COD>118</DELIVERY_PRICE_COD></DELIVERY>
+  <DELIVERY><DELIVERY_ID>PPL</DELIVERY_ID><DELIVERY_PRICE>109</DELIVERY_PRICE><DELIVERY_PRICE_COD>148</DELIVERY_PRICE_COD></DELIVERY>
+  <PARAM><PARAM_NAME>Výkon</PARAM_NAME><VAL>50 lm</VAL></PARAM>
+  <PARAM><PARAM_NAME>Výdrž</PARAM_NAME><VAL>12 h</VAL></PARAM>
+</SHOPITEM>
+<SHOPITEM>
+  <ITEM_ID>brasna-nosic-1</ITEM_ID>
+  <PRODUCTNAME>Brašna na nosič 20 l</PRODUCTNAME>
+  <DESCRIPTION>Zavěsíte ji jednou rukou, ucho slouží k nošení.</DESCRIPTION>
+  <URL>https://example.com/zbozi/brasna-nosic/?varianta=1</URL>
+  <IMGURL>https://example.com/foto/brasna-nosic.jpg</IMGURL>
+  <PRICE_VAT>1490</PRICE_VAT>
+  <CATEGORYTEXT>Heureka.cz | Sport a outdoor | Sporty | Cyklistika | Příslušenství na kolo | Brašny na kolo</CATEGORYTEXT>
+  <DELIVERY_DATE>1</DELIVERY_DATE>
+  <DELIVERY><DELIVERY_ID>ZASILKOVNA</DELIVERY_ID><DELIVERY_PRICE>79</DELIVERY_PRICE><DELIVERY_PRICE_COD>118</DELIVERY_PRICE_COD></DELIVERY>
+  <DELIVERY><DELIVERY_ID>PPL</DELIVERY_ID><DELIVERY_PRICE>109</DELIVERY_PRICE><DELIVERY_PRICE_COD>148</DELIVERY_PRICE_COD></DELIVERY>
+  <PARAM><PARAM_NAME>Objem</PARAM_NAME><VAL>20 l</VAL></PARAM>
+  <PARAM><PARAM_NAME>Uchycení</PARAM_NAME><VAL>háčky 8–16 mm</VAL></PARAM>
+</SHOPITEM>
+<SHOPITEM>
+  <ITEM_ID>lahev-litr-1</ITEM_ID>
+  <PRODUCTNAME>Láhev 0,75 l</PRODUCTNAME>
+  <DESCRIPTION>Široké hrdlo se dobře myje.</DESCRIPTION>
+  <URL>https://example.com/zbozi/lahev-litr/?varianta=1</URL>
+  <IMGURL>https://example.com/foto/lahev-litr.jpg</IMGURL>
+  <PRICE_VAT>199</PRICE_VAT>
+  <CATEGORYTEXT>Heureka.cz | Sport a outdoor | Sporty | Cyklistika | Příslušenství na kolo | Láhve na kolo</CATEGORYTEXT>
+  <DELIVERY_DATE>1</DELIVERY_DATE>
+  <DELIVERY><DELIVERY_ID>ZASILKOVNA</DELIVERY_ID><DELIVERY_PRICE>79</DELIVERY_PRICE><DELIVERY_PRICE_COD>118</DELIVERY_PRICE_COD></DELIVERY>
+  <DELIVERY><DELIVERY_ID>PPL</DELIVERY_ID><DELIVERY_PRICE>109</DELIVERY_PRICE><DELIVERY_PRICE_COD>148</DELIVERY_PRICE_COD></DELIVERY>
+  <PARAM><PARAM_NAME>Objem</PARAM_NAME><VAL>0,75 l</VAL></PARAM>
+  <PARAM><PARAM_NAME>Mytí</PARAM_NAME><VAL>v myčce</VAL></PARAM>
+</SHOPITEM>
+<SHOPITEM>
+  <ITEM_ID>helma-stezka-1</ITEM_ID>
+  <PRODUCTNAME>Helma Stezka S/M, 54–58 cm</PRODUCTNAME>
+  <DESCRIPTION>Obvod hlavy změřte dva prsty nad obočím.</DESCRIPTION>
+  <URL>https://example.com/zbozi/helma-stezka/?varianta=1</URL>
+  <IMGURL>https://example.com/foto/helma-stezka.jpg</IMGURL>
+  <PRICE_VAT>1590</PRICE_VAT>
+  <CATEGORYTEXT>Heureka.cz | Sport a outdoor | Sporty | Cyklistika | Oblečení a boty na kolo | Helmy na kolo</CATEGORYTEXT>
+  <DELIVERY_DATE>1</DELIVERY_DATE>
+  <DELIVERY><DELIVERY_ID>ZASILKOVNA</DELIVERY_ID><DELIVERY_PRICE>79</DELIVERY_PRICE><DELIVERY_PRICE_COD>118</DELIVERY_PRICE_COD></DELIVERY>
+  <DELIVERY><DELIVERY_ID>PPL</DELIVERY_ID><DELIVERY_PRICE>109</DELIVERY_PRICE><DELIVERY_PRICE_COD>148</DELIVERY_PRICE_COD></DELIVERY>
+  <ITEMGROUP_ID>helma-stezka</ITEMGROUP_ID>
+  <PARAM><PARAM_NAME>Velikost</PARAM_NAME><VAL>S/M, 54–58 cm</VAL></PARAM>
+  <PARAM><PARAM_NAME>Hmotnost</PARAM_NAME><VAL>310 g</VAL></PARAM>
+  <PARAM><PARAM_NAME>Norma</PARAM_NAME><VAL>EN 1078</VAL></PARAM>
+</SHOPITEM>
+<SHOPITEM>
+  <ITEM_ID>helma-stezka-2</ITEM_ID>
+  <PRODUCTNAME>Helma Stezka L/XL, 58–62 cm</PRODUCTNAME>
+  <DESCRIPTION>Obvod hlavy změřte dva prsty nad obočím.</DESCRIPTION>
+  <URL>https://example.com/zbozi/helma-stezka/?varianta=2</URL>
+  <IMGURL>https://example.com/foto/helma-stezka.jpg</IMGURL>
+  <PRICE_VAT>1590</PRICE_VAT>
+  <CATEGORYTEXT>Heureka.cz | Sport a outdoor | Sporty | Cyklistika | Oblečení a boty na kolo | Helmy na kolo</CATEGORYTEXT>
+  <DELIVERY_DATE>1</DELIVERY_DATE>
+  <DELIVERY><DELIVERY_ID>ZASILKOVNA</DELIVERY_ID><DELIVERY_PRICE>79</DELIVERY_PRICE><DELIVERY_PRICE_COD>118</DELIVERY_PRICE_COD></DELIVERY>
+  <DELIVERY><DELIVERY_ID>PPL</DELIVERY_ID><DELIVERY_PRICE>109</DELIVERY_PRICE><DELIVERY_PRICE_COD>148</DELIVERY_PRICE_COD></DELIVERY>
+  <ITEMGROUP_ID>helma-stezka</ITEMGROUP_ID>
+  <PARAM><PARAM_NAME>Velikost</PARAM_NAME><VAL>L/XL, 58–62 cm</VAL></PARAM>
+  <PARAM><PARAM_NAME>Hmotnost</PARAM_NAME><VAL>310 g</VAL></PARAM>
+  <PARAM><PARAM_NAME>Norma</PARAM_NAME><VAL>EN 1078</VAL></PARAM>
+</SHOPITEM>
+<SHOPITEM>
+  <ITEM_ID>zamek-podkova-1</ITEM_ID>
+  <PRODUCTNAME>Zámek Podkova</PRODUCTNAME>
+  <DESCRIPTION>Obepne rám i stojan. Držák na rám je v balení.</DESCRIPTION>
+  <URL>https://example.com/zbozi/zamek-podkova/?varianta=1</URL>
+  <IMGURL>https://example.com/foto/zamek-podkova.jpg</IMGURL>
+  <PRICE_VAT>890</PRICE_VAT>
+  <CATEGORYTEXT>Heureka.cz | Sport a outdoor | Sporty | Cyklistika | Příslušenství na kolo | Zámky na kolo</CATEGORYTEXT>
+  <DELIVERY_DATE>1</DELIVERY_DATE>
+  <DELIVERY><DELIVERY_ID>ZASILKOVNA</DELIVERY_ID><DELIVERY_PRICE>79</DELIVERY_PRICE><DELIVERY_PRICE_COD>118</DELIVERY_PRICE_COD></DELIVERY>
+  <DELIVERY><DELIVERY_ID>PPL</DELIVERY_ID><DELIVERY_PRICE>109</DELIVERY_PRICE><DELIVERY_PRICE_COD>148</DELIVERY_PRICE_COD></DELIVERY>
+  <PARAM><PARAM_NAME>Tloušťka oblouku</PARAM_NAME><VAL>13 mm</VAL></PARAM>
+  <PARAM><PARAM_NAME>Hmotnost</PARAM_NAME><VAL>1,1 kg</VAL></PARAM>
+</SHOPITEM>
+<SHOPITEM>
+  <ITEM_ID>pumpa-dilna-1</ITEM_ID>
+  <PRODUCTNAME>Dílenská pumpa</PRODUCTNAME>
+  <DESCRIPTION>Stojí pevně a tlak přečtete ve stoje.</DESCRIPTION>
+  <URL>https://example.com/zbozi/pumpa-dilna/?varianta=1</URL>
+  <IMGURL>https://example.com/foto/pumpa-dilna.jpg</IMGURL>
+  <PRICE_VAT>790</PRICE_VAT>
+  <CATEGORYTEXT>Heureka.cz | Sport a outdoor | Sporty | Cyklistika | Nářadí na kolo a údržba | Hustilky</CATEGORYTEXT>
+  <DELIVERY_DATE>1</DELIVERY_DATE>
+  <DELIVERY><DELIVERY_ID>ZASILKOVNA</DELIVERY_ID><DELIVERY_PRICE>79</DELIVERY_PRICE><DELIVERY_PRICE_COD>118</DELIVERY_PRICE_COD></DELIVERY>
+  <DELIVERY><DELIVERY_ID>PPL</DELIVERY_ID><DELIVERY_PRICE>109</DELIVERY_PRICE><DELIVERY_PRICE_COD>148</DELIVERY_PRICE_COD></DELIVERY>
+  <PARAM><PARAM_NAME>Nejvyšší tlak</PARAM_NAME><VAL>11 bar</VAL></PARAM>
+  <PARAM><PARAM_NAME>Ventilky</PARAM_NAME><VAL>galuskový, auto</VAL></PARAM>
+</SHOPITEM>
+<SHOPITEM>
+  <ITEM_ID>multiklic-1</ITEM_ID>
+  <PRODUCTNAME>Multiklíč 14 funkcí</PRODUCTNAME>
+  <DESCRIPTION>Imbusy 2–8 mm, torx T25 a nýtovač. Vejde se do kapsy.</DESCRIPTION>
+  <URL>https://example.com/zbozi/multiklic/?varianta=1</URL>
+  <IMGURL>https://example.com/foto/multiklic.jpg</IMGURL>
+  <PRICE_VAT>490</PRICE_VAT>
+  <CATEGORYTEXT>Heureka.cz | Sport a outdoor | Sporty | Cyklistika | Nářadí na kolo a údržba | Nářadí na kolo</CATEGORYTEXT>
+  <DELIVERY_DATE>1</DELIVERY_DATE>
+  <DELIVERY><DELIVERY_ID>ZASILKOVNA</DELIVERY_ID><DELIVERY_PRICE>79</DELIVERY_PRICE><DELIVERY_PRICE_COD>118</DELIVERY_PRICE_COD></DELIVERY>
+  <DELIVERY><DELIVERY_ID>PPL</DELIVERY_ID><DELIVERY_PRICE>109</DELIVERY_PRICE><DELIVERY_PRICE_COD>148</DELIVERY_PRICE_COD></DELIVERY>
+  <PARAM><PARAM_NAME>Hmotnost</PARAM_NAME><VAL>165 g</VAL></PARAM>
+</SHOPITEM>
+</SHOP>

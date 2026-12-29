@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="cs" data-vzhled="a">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Cyklistické díly a doplňky – ukázka e-shopu</title>
+<meta name="description" content="Ukázka nového vzhledu e-shopu s cyklistickými potřebami. Všechny údaje jsou ukázkové.">
+<link rel="icon" href="ikona.svg" type="image/svg+xml">
+<link rel="stylesheet" href="pisma/pisma.css">
+<link rel="stylesheet" href="pisma/pisma-bc.css">
+<link rel="stylesheet" href="styl.css">
+</head>
+<body>
+<a class="preskoc" href="#obsah">Přejít na obsah</a>
+<div class="ukazka"><div class="sirka">
+  <p><b>Ukázková data.</b> <span>Název, zboží, ceny i kontakty jsou vymyšlené.</span> <a href="#/ukazka">Co si tu vyzkoušet</a></p>
+  <div class="barvy" role="group" aria-label="Varianta vzhledu">
+    <span>Varianta:</span>
+    <button type="button" data-b="a">A Nákres</button><button type="button" data-b="b">B Katalog</button><button type="button" data-b="c">C Moje kolo</button>
+  </div>
+</div></div>
+<header class="hlava"><div class="sirka">
+  <a class="logo" href="#/"><svg viewBox="0 0 48 30" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3"><circle cx="10" cy="20" r="8"/><circle cx="38" cy="20" r="8"/><path d="M10 20l8-13h14l6 13M18 7l6 13 8-13M24 20H10M15 3h6M32 7l-1-4h5" stroke-linejoin="round"/></g></svg><span>Váš cykloobchod</span></a>
+  <form class="hledani" role="search" autocomplete="off">
+    <label class="skryte" for="hledej">Hledat v e-shopu</label>
+    <input id="hledej" type="search" placeholder="Hledejte díl nebo rozměr" role="combobox" aria-expanded="false" aria-controls="naseptavac" aria-autocomplete="list">
+    <button type="submit">Hledat</button>
+    <div id="naseptavac" role="listbox" aria-label="Nalezené zboží" hidden></div>
+  </form>
+  <button class="moje" type="button" id="mojeKolo">Moje kolo</button>
+  <a class="kosikLink" href="#/kosik">Košík <b id="pocet">0</b></a>
+</div>
+<nav class="menu" aria-label="Kategorie"><div class="sirka" id="menu"></div></nav>
+</header>
+<main id="obsah" tabindex="-1"></main>
+<footer><div class="sirka">
+  <section><h2>Prodejna</h2><p>Ukázková 12, Sázava<br>Po–Pá 9–17 h, So 9–12 h</p><p class="mala">Adresa i otevírací doba jsou ukázkové.</p></section>
+  <section><h2>Poradíme s výběrem</h2><p><a href="tel:+420000000000">000 000 000</a><br><a href="mailto:obchod@example.com">obchod@example.com</a></p></section>
+  <section><h2>Nákup</h2><p>Sem přijdou vaše obchodní podmínky, reklamace, ochrana osobních údajů, IČO a sídlo.</p></section>
+</div></footer>
+<div id="hlaska" role="status" aria-live="polite"></div>
+<dialog id="dlgKolo" aria-labelledby="dlgKoloN"><form method="dialog" id="fKolo">
+  <h2 id="dlgKoloN">Moje kolo</h2>
+  <p>U plášťů a duší pak porovnáme průměr ráfku, u řetězů a kazet počet převodů.</p>
+  <label for="mkKola">Průměr kol <small>číslo na boku pláště</small></label>
+  <select id="mkKola"><option value="">Nevím</option><option value="27,5">27,5″</option><option value="28">28″ (700C)</option><option value="29">29″</option></select>
+  <label for="mkPrev">Počet koleček vzadu</label>
+  <select id="mkPrev"><option value="">Nevím</option><option>9</option><option>10</option><option>11</option><option>12</option></select>
+  <div class="dlgAkce"><button class="hlavni" value="ulozit">Uložit kolo</button><button value="smazat">Smazat</button><button value="zavrit">Zavřít</button></div>
+</form></dialog>
+<noscript>Ukázka potřebuje zapnutý JavaScript.</noscript>
+<script src="data.js"></script><script src="kresby.js"></script><script src="app.js"></script>
+</body></html>
