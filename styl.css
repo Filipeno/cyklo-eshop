@@ -227,3 +227,25 @@ dialog label{display:block;font-weight:600;margin:16px 0 6px}dialog small{font-w
   .uvodC .sirka{padding-block:26px 24px}.uvodC .varianty div{flex-wrap:nowrap}.uvodC .varianty span{padding:12px 0;min-width:70px;font-size:22px}.otazky{margin-top:16px;gap:8px 40px}
 }
 @media(max-width:480px){.logo svg{display:none}}
+/* porovnání s kolem: zelená jen tam, kde není co ověřovat */
+.sedi.over{color:var(--ink)}.sedi.over::before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;border:2px solid var(--ink);margin-right:7px}
+.rozm{font-size:15px;color:var(--tlum)}
+.pred{margin-top:14px;padding-left:14px;border-left:4px solid var(--akc)}
+.chybi{margin:8px 0 0;font-weight:500}.sekce>.chybi{margin:0 0 20px}.pas .sirka>div{flex:1;max-width:62ch}
+.err:empty{display:none}.varianty .err{margin-top:8px}
+.napoveda{margin-top:16px;max-width:66ch}.napoveda summary{cursor:pointer;font-weight:600;padding:6px 0;color:var(--odkaz);width:max-content}
+.napoveda p{margin:8px 0}.napoveda table{width:auto}.napoveda th,.napoveda td{padding:5px 22px 5px 0}.napoveda th{font-weight:600}
+dialog{max-height:calc(100dvh - 32px);overflow:auto}dialog p{margin-top:8px}dialog small{display:block}
+.uvodB .podTab{margin:18px 0 0}.dveTab{grid-template-columns:minmax(0,1fr)}.rozmery{table-layout:fixed}.rozmery tr>:first-child{width:96px}
+.uvodC .varianty span{min-width:64px;padding:14px 18px}.uvodC .varianty label:last-child span{font-size:18px}
+@media(max-width:860px){
+  .uvodC .varianty div{flex-wrap:wrap}.uvodC .varianty span{min-width:62px;padding:12px 6px}.uvodC .varianty label:last-child span{font-size:16px;padding-inline:12px}
+  /* tabulka na telefonu: rozměry pod sebou, druhy zboží vedle sebe */
+  .rozmery{display:grid;grid-auto-flow:column;grid-template-columns:72px minmax(0,1fr) minmax(0,1fr);grid-template-rows:auto repeat(calc(var(--n) + 1),auto)}
+  .rozmery caption{grid-column:1/-1;grid-row:1;display:block}.rozmery thead,.rozmery tbody,.rozmery tr{display:contents}
+  .rozmery th,.rozmery td{display:flex;align-items:center;height:auto;min-height:46px;padding:0 12px;font-size:16px;width:auto!important}.rozmery td a{white-space:nowrap;padding:11px 0}
+  .rozmery tbody th{background:var(--podklad)}
+}
+/* „Nevím“ stejně vysoké jako čísla, i když se zalomí na vlastní řádek */
+.uvodC .varianty label span,.uvodC .varianty label:last-child span{box-sizing:border-box;height:69px;padding-block:0;display:grid;place-items:center}
+@media(max-width:860px){.uvodC .varianty label span,.uvodC .varianty label:last-child span{height:59px}}

@@ -42,11 +42,12 @@
 <div id="hlaska" role="status" aria-live="polite"></div>
 <dialog id="dlgKolo" aria-labelledby="dlgKoloN"><form method="dialog" id="fKolo">
   <h2 id="dlgKoloN">Moje kolo</h2>
-  <p>U plášťů a duší pak porovnáme průměr ráfku, u řetězů a kazet počet převodů.</p>
-  <label for="mkKola">Průměr kol <small>číslo na boku pláště</small></label>
-  <select id="mkKola"><option value="">Nevím</option><option value="27,5">27,5″</option><option value="28">28″ (700C)</option><option value="29">29″</option></select>
-  <label for="mkPrev">Počet koleček vzadu</label>
-  <select id="mkPrev"><option value="">Nevím</option><option>9</option><option>10</option><option>11</option><option>12</option></select>
+  <p>Stačí vyplnit jen jedno. U plášťů a duší porovnáme průměr kol, u řetězů a kazet počet koleček vzadu.</p>
+  <label for="mkKola">Průměr kol</label>
+  <select id="mkKola"></select>
+  <label for="mkPrev">Počet koleček vzadu <small>jen na zadním kole, ne všechny převody</small></label>
+  <select id="mkPrev"></select>
+  <div id="napoveda"></div>
   <div class="dlgAkce"><button class="hlavni" value="ulozit">Uložit kolo</button><button value="smazat">Smazat</button><button value="zavrit">Zavřít</button></div>
 </form></dialog>
 <noscript>Ukázka potřebuje zapnutý JavaScript.</noscript>
